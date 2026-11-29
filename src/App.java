@@ -23,37 +23,29 @@ public class App {
             
             switch (operador) {
                 case 1:
-                    System.out.println("Digite o primeiro número: ");
-                    numero1 = scanner.nextInt();
-                    System.out.println("\nDigite o segundo número: ");
-                    numero2 = scanner.nextInt();
+                    numero1 = Menu.lerNumero(scanner, "Digite o primeiro número: ");
+                    numero2 = Menu.lerNumero(scanner, "Digite o segundo número: ");
                     resultado = numero1 + numero2;
                     System.out.println("\nA soma dos números resulta em: " + resultado);
                     System.out.println("Tente novamente! :)\n");
                     break;
                 case 2:
-                    System.out.println("Digite o primeiro número: ");
-                    numero1 = scanner.nextInt();
-                    System.out.println("\nDigite o segundo número: ");
-                    numero2 = scanner.nextInt();  
+                    numero1 = Menu.lerNumero(scanner, "Digite o primeiro número: ");
+                    numero2 = Menu.lerNumero(scanner, "Digite o segundo número: ");  
                     resultado = numero1 - numero2;
                     System.out.println("\nA subtração dos números resulta em: " + resultado);
                     System.out.println("Tente novamente! :)\n");
                     break;
                 case 3: 
-                    System.out.println("Digite o primeiro número: ");
-                    numero1 = scanner.nextInt();
-                    System.out.println("\nDigite o segundo número: ");
-                    numero2 = scanner.nextInt(); 
+                    numero1 = Menu.lerNumero(scanner, "Digite o primeiro número: ");
+                    numero2 = Menu.lerNumero(scanner, "Digite o segundo número: "); 
                     resultado = numero1 / numero2;
                     System.out.println("\nA divisão dos números resulta em: " + resultado);
                     System.out.println("Tente novamente! :)\n");
                     break;
                 case 4:
-                    System.out.println("Digite o primeiro número: ");
-                    numero1 = scanner.nextInt();
-                    System.out.println("\nDigite o segundo número: ");
-                    numero2 = scanner.nextInt();  
+                    numero1 = Menu.lerNumero(scanner, "Digite o primeiro número: ");
+                    numero2 = Menu.lerNumero(scanner, "Digite o segundo número: ");  
                     resultado = numero1 * numero2;
                     System.out.println("\nA multiplicação dos números resulta em: " + resultado);
                     System.out.println("Tente novamente! :)\n");

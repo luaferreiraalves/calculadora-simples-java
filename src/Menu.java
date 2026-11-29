@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Menu {
     
     public static void exibirMenu() {
@@ -11,5 +13,10 @@ public class Menu {
             System.out.println("[3] - Divisão (/)");
             System.out.println("[4] - Multiplicação (*)");
             System.out.println("[5] - Sair ");
+    }
+
+    public static int lerNumero(Scanner scanner, String mensagem) {
+        System.out.println(mensagem);
+        return scanner.nextInt();
     }
 }
