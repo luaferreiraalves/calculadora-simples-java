@@ -39,9 +39,14 @@ public class App {
                 case 3: 
                     numero1 = Menu.lerNumero(scanner, "Digite o primeiro número: ");
                     numero2 = Menu.lerNumero(scanner, "Digite o segundo número: "); 
-                    resultado = numero1 / numero2;
-                    System.out.println("\nA divisão dos números resulta em: " + resultado);
-                    System.out.println("Tente novamente! :)\n");
+                    if (numero2 == 0) {
+                        System.out.println("\nNão é possível dividir " + numero1 + " por zero. Tente novamente!");
+                        
+                    } else {
+                        resultado = numero1 / numero2;
+                        System.out.println("\nA divisão dos números resulta em: " + resultado);
+                        System.out.println("Tente novamente! :)\n");
+                    }
                     break;
                 case 4:
                     numero1 = Menu.lerNumero(scanner, "Digite o primeiro número: ");
