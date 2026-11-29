@@ -1,18 +1,37 @@
-## Getting Started
+## Calculadora Simples em Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Calculadora de terminal feita em Java, com menu interativo para operações básicas.
 
-## Folder Structure
+## Funcionalidades
 
-The workspace contains two folders by default, where:
+- Soma, subtração, divisão e multiplicação.
+- Menu interativo que se repete até o usuário escolher sair.
+- Tratamento de opção inválida.
+- Proteção contra divisão por zero.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Como executar
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+Pré-requisito: Java JDK 17 ou superior instalado.
+```bash
+git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+cd NOME-DO-REPOSITORIO/src
+javac App.java Menu.java
+java App
+```
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Estrutura
 
-## Dependency Management
+- `App.java`: lógica principal e repetição do menu.
+- `Menu.java`: métodos auxiliares (exibir menu, ler número, dividir)
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## O que pratiquei
+
+`Scanner`, laço `while`, `switch`, métodos, separação do código em classes.
+
+## Próximos passos
+
+- Criar uma classe `Calculadora` para operações.
+- Usar `double` para aceitar números decimais.
+- Tratar entradas inválidas (letras no lugar de números).
+
+
